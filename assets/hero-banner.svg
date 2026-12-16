@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 280" width="1280" height="280">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0e14"/>
+      <stop offset="35%" stop-color="#161b22"/>
+      <stop offset="70%" stop-color="#1a1528"/>
+      <stop offset="100%" stop-color="#0b0e14"/>
+    </linearGradient>
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="50%" stop-color="#ffb703"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#00c853"/>
+    </linearGradient>
+    <radialGradient id="glowCenter" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(0,240,255,0.15)"/>
+      <stop offset="70%" stop-color="rgba(0,240,255,0.02)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0)"/>
+    </radialGradient>
+    <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(255,183,3,0.12)"/>
+      <stop offset="70%" stop-color="rgba(255,183,3,0.02)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0)"/>
+    </radialGradient>
+    <filter id="textGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1280" height="280" fill="url(#bgGradient)"/>
+  
+  <!-- Subtle glow effects -->
+  <ellipse cx="200" cy="140" rx="300" ry="180" fill="url(#glowCenter)"/>
+  <ellipse cx="1080" cy="140" rx="300" ry="180" fill="url(#glowGold)"/>
+  
+  <!-- Top accent line -->
+  <line x1="0" y1="0" x2="1280" y2="0" stroke="url(#accentGradient)" stroke-width="2" opacity="0.6"/>
+  
+  <!-- Left decorative element - compass/navigation -->
+  <g transform="translate(80, 140)" opacity="0.4">
+    <circle r="50" fill="none" stroke="#00f0ff" stroke-width="1.5"/>
+    <circle r="35" fill="none" stroke="#00f0ff" stroke-width="1" stroke-dasharray="8 4"/>
+    <circle r="20" fill="none" stroke="#ffb703" stroke-width="1.5"/>
+    <line x1="0" y1="-50" x2="0" y2="-60" stroke="#00f0ff" stroke-width="2" stroke-linecap="round"/>
+    <line x1="0" y1="50" x2="0" y2="60" stroke="#00f0ff" stroke-width="2" stroke-linecap="round"/>
+    <line x1="-50" y1="0" x2="-60" y2="0" stroke="#00f0ff" stroke-width="2" stroke-linecap="round"/>
+    <line x1="50" y1="0" x2="60" y2="0" stroke="#00f0ff" stroke-width="2" stroke-linecap="round"/>
+    <polygon points="0,-55 -4,-45 4,-45" fill="#00f0ff"/>
+  </g>
+  
+  <!-- Main Title -->
+  <text x="640" y="105" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', monospace" font-size="36" font-weight="600" fill="url(#textGradient)" filter="url(#textGlow)" letter-spacing="0.5">
+    Laxmikant Prakash Rokade
+  </text>
+  
+  <!-- Subtitle/Tagline -->
+  <text x="640" y="148" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', monospace" font-size="16" font-weight="400" fill="#8b949e" letter-spacing="0.3">
+    B.Tech IT Student • Full-Stack Developer • Generative AI Explorer
+  </text>
+  
+  <!-- Divider -->
+  <g transform="translate(640, 165)">
+    <line x1="-60" y1="0" x2="60" y2="0" stroke="#00f0ff" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+    <circle cx="0" cy="0" r="4" fill="#ffb703"/>
+    <line x1="-80" y1="0" x2="-68" y2="0" stroke="#ffb703" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+    <line x1="68" y1="0" x2="80" y2="0" stroke="#ffb703" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+  </g>
+  
+  <!-- Tagline -->
+  <text x="640" y="195" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', monospace" font-size="13" font-weight="500" fill="#00f0ff" opacity="0.85" letter-spacing="0.5">
+    "Setting Sail Across Code &amp; Intelligence" ⚡
+  </text>
+  
+  <!-- Bottom accent line -->
+  <line x1="0" y1="278" x2="1280" y2="278" stroke="url(#accentGradient)" stroke-width="1" opacity="0.4"/>
+  
+  <!-- Right decorative element - subtle wave/line -->
+  <g transform="translate(1200, 140)" opacity="0.3">
+    <path d="M0,-40 Q20,-30 20,-10 Q20,10 0,20 Q-20,30 -20,10 Q-20,-10 0,-40" fill="none" stroke="#00f0ff" stroke-width="1.5"/>
+  </g>
+</svg>

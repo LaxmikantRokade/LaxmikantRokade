@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 60" width="1280" height="60">
+  <defs>
+    <linearGradient id="dividerGradient" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="transparent"/>
+      <stop offset="20%" stop-color="#00f0ff"/>
+      <stop offset="40%" stop-color="#ffb703"/>
+      <stop offset="50%" stop-color="#00f0ff"/>
+      <stop offset="60%" stop-color="#ffb703"/>
+      <stop offset="80%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </linearGradient>
+    <linearGradient id="dividerGradientDark" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="transparent"/>
+      <stop offset="20%" stop-color="#1a1528"/>
+      <stop offset="40%" stop-color="#161b22"/>
+      <stop offset="50%" stop-color="#0d1117"/>
+      <stop offset="60%" stop-color="#161b22"/>
+      <stop offset="80%" stop-color="#1a1528"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Subtle background glow -->
+  <rect x="0" y="20" width="1280" height="20" fill="url(#dividerGradientDark)"/>
+  
+  <!-- Main divider line -->
+  <line x1="0" y1="30" x2="1280" y2="30" stroke="url(#dividerGradient)" stroke-width="1.5" stroke-linecap="round"/>
+  
+  <!-- Center accent -->
+  <circle cx="640" cy="30" r="6" fill="#0d1117" stroke="#ffb703" stroke-width="2"/>
+  <circle cx="640" cy="30" r="3" fill="#ffb703"/>
+  
+  <!-- Small decorative dots -->
+  <circle cx="320" cy="30" r="2" fill="#00f0ff" opacity="0.6"/>
+  <circle cx="960" cy="30" r="2" fill="#00f0ff" opacity="0.6"/>
+  <circle cx="160" cy="30" r="1.5" fill="#ffb703" opacity="0.5"/>
+  <circle cx="1120" cy="30" r="1.5" fill="#ffb703" opacity="0.5"/>
+</svg>

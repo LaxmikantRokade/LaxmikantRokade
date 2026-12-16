@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 120" width="1280" height="120">
+  <defs>
+    <linearGradient id="footerGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0e14"/>
+      <stop offset="50%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </linearGradient>
+    <linearGradient id="waveGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="50%" stop-color="#ffb703"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background fade -->
+  <rect width="1280" height="120" fill="url(#footerGradient)"/>
+  
+  <!-- Wave path -->
+  <path d="M0,60 Q160,20 320,40 Q480,60 640,40 Q800,20 960,40 Q1120,60 1280,40 L1280,120 L0,120 Z" fill="url(#waveGradient)" opacity="0.15"/>
+  <path d="M0,80 Q160,40 320,60 Q480,80 640,60 Q800,40 960,60 Q1120,80 1280,55 L1280,120 L0,120 Z" fill="url(#waveGradient)" opacity="0.1"/>
+  
+  <!-- Top highlight line -->
+  <path d="M0,30 Q160,-10 320,10 Q480,30 640,10 Q800,-10 960,10 Q1120,30 1280,5" fill="none" stroke="url(#waveGradient)" stroke-width="1.5" opacity="0.4"/>
+</svg>
