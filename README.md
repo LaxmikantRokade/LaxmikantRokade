@@ -25,6 +25,17 @@
 
 ## 👒 Captain's Log
 
+## 👤 Professional Identity
+
+**Laxmikant Prakash Rokade** — also known online as **Luffy**. I am a B.Tech Information Technology student based in Maharashtra, India, interested in software development, web technologies, and AI.
+
+Find my public profiles:
+- [LinkedIn](https://www.linkedin.com/in/laxmikant-rokade-313278335/)
+- [Instagram — @justluffy_1909](https://www.instagram.com/justluffy_1909/)
+- [YouTube — @Hey__L_u_f_f_y](https://www.youtube.com/@Hey__L_u_f_f_y)
+- [GitHub](https://github.com/LaxmikantRokade)
+
+
 <div align="center">
   <img src="./assets/captains-log.svg" width="100%" alt="Captain's log - about Laxmikant" />
 </div>
